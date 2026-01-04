@@ -1,0 +1,143 @@
+.examples {
+  background-color: var(--bg-surface);
+}
+
+.examples__header {
+  text-align: center;
+  margin-bottom: var(--space-3xl);
+}
+
+.examples__title {
+  font-size: var(--font-size-4xl);
+  font-weight: 700;
+  margin-bottom: var(--space-md);
+  letter-spacing: -0.02em;
+}
+
+.examples__subtitle {
+  font-size: var(--font-size-lg);
+  color: var(--text-secondary);
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.examples__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: var(--space-xl);
+}
+
+.example-card {
+  background-color: var(--bg-primary);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  transition: border-color var(--transition-fast);
+}
+
+.example-card:hover {
+  border-color: var(--accent);
+}
+
+.example-card__mockup {
+  padding: var(--space-xl);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: var(--bg-elevated);
+  border-bottom: 1px solid var(--border-color);
+}
+
+.example-card__phone {
+  width: 140px;
+  height: 280px;
+  background-color: var(--bg-primary);
+  border-radius: var(--radius-xl);
+  border: 2px solid var(--border-color);
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.example-card__notch {
+  width: 60px;
+  height: 20px;
+  background-color: var(--bg-surface);
+  border-radius: 0 0 var(--radius-md) var(--radius-md);
+  margin: 0 auto;
+}
+
+.example-card__content {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--accent);
+}
+
+.example-card__screen--workout .example-card__phone {
+  border-color: #22c55e;
+}
+.example-card__screen--workout .example-card__content {
+  color: #22c55e;
+}
+
+.example-card__screen--video .example-card__phone {
+  border-color: #ef4444;
+}
+.example-card__screen--video .example-card__content {
+  color: #ef4444;
+}
+
+.example-card__screen--booking .example-card__phone {
+  border-color: #f59e0b;
+}
+.example-card__screen--booking .example-card__content {
+  color: #f59e0b;
+}
+
+.example-card__screen--progress .example-card__phone {
+  border-color: #8b5cf6;
+}
+.example-card__screen--progress .example-card__content {
+  color: #8b5cf6;
+}
+
+.example-card__info {
+  padding: var(--space-xl);
+}
+
+.example-card__icon {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--accent-subtle);
+  border-radius: var(--radius-md);
+  color: var(--accent);
+  margin-bottom: var(--space-md);
+}
+
+.example-card__title {
+  font-size: var(--font-size-lg);
+  font-weight: 600;
+  margin-bottom: var(--space-sm);
+}
+
+.example-card__description {
+  font-size: var(--font-size-sm);
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+  .examples__title {
+    font-size: var(--font-size-3xl);
+  }
+
+  .examples__grid {
+    grid-template-columns: 1fr;
+  }
+}
